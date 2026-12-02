@@ -88,6 +88,17 @@ Hosting       →  Netlify (free tier)
 ```
 
 ---
+## 💬 Feedback
+
+I'm actively improving ForkFind and I want to hear what's confusing, missing or broken.
+
+<!-- TODO: create a free Google Form and paste its link below. -->
+👉 **[Send feedback (takes 1 minute)](https://docs.google.com/forms/d/e/1FAIpQLSfz1Glr7st0SeZghOQ7yq0mnClggtnuGodFvpEmJWDyxqYB9w/viewform?usp=dialog)**
+
+You can also [open an issue](https://github.com/kvertigo369-rgb/forkfind-app/issues) on GitHub.
+
+
+
 
 ## 📸 Screenshots
 
